@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 Hi, I'm Akash J, a Computer Science (Data Science) student at Dayananda Sagar Academy of Technology and Management in Bengaluru, graduating in 2027 with a CGPA of 9.23. <br>I mostly build applied AI for healthcare and legal documents. <br>During my internship at Boston Technology Corporation, I fine-tuned transformer models and built OCR pipelines that pull data from U.S. medical forms<br> My main project is NeuroGuard, a platform for screening cognitive decline. It combines six MoCA-style cognitive tests, a speech model trained on DementiaBank data (0.905 ROC-AUC) and an MRI model, all built with FastAPI and React. <br>I also built LegalLense, a multi-agent system that summarizes legal documents and won an ideathon. I co-authored a paper on failure patterns in multi-agent LLM pipelines, which won Best Paper at the SSMRV International Conference in 2026. <br>I'm AWS Certified Cloud Practitioner, and I practise DSA in C++ regularly.
 
 
