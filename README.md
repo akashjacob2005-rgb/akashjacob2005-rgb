@@ -1,18 +1,38 @@
-# About Me:
-Hi, I'm Akash J, a Computer Science (Data Science) student at Dayananda Sagar Academy of Technology and Management in Bengaluru, graduating in 2027 with a CGPA of 9.23. <br>I mostly build applied AI for healthcare and legal documents. <br>During my internship at Boston Technology Corporation, I fine-tuned transformer models and built OCR pipelines that pull data from U.S. medical forms<br> My main project is NeuroGuard, a platform for screening cognitive decline. It combines six MoCA-style cognitive tests, a speech model trained on DementiaBank data (0.905 ROC-AUC) and an MRI model, all built with FastAPI and React. <br>I also built LegalLense, a multi-agent system that summarizes legal documents and won an ideathon. I co-authored a paper on failure patterns in multi-agent LLM pipelines, which won Best Paper at the SSMRV International Conference in 2026. <br>I'm AWS Certified Cloud Practitioner, and I practise DSA in C++ regularly.
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Akash J. AI / ML Engineer / Healthcare + Legal AI / Agentic Systems.">
+</p>
 
+<p align="center">
+  <img src="assets/about.svg" width="100%" alt="I build AI that turns messy data into something people trust. Best Paper, SSMRV International Conference 2026. Interned at Boston Technology Corporation: OCR on Medical Forms. AWS Certified Cloud Practitioner. I&#x27;m a fourth-year Computer Science (Data Science) student at Dayananda Sagar Academy of Technology and Management. I like work that sits between models and the software around them: training something that&#x27;s well calibrated, then shipping it behind an API that&#x27;s secure, tested and containerised. Lately that&#x27;s meant Agentic LLM Workflows, and studying how they fail. I build Multi-Agent Systems where each agent has one clear job, with FastAPI on the backend, React on the frontend and Docker to ship it all. Most of my projects are in Healthcare and Legal AI, using fine-tuned Transformers and OCR Pipelines. Outside of code, I led my department&#x27;s 30-member team to multiple wins in college cultural events. Right now: Practising DSA in C++ and looking for Internships.">
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)]([https://linkedin.com/in/Akash Jacob](https://www.linkedin.com/in/akash-jacob-148644322/)) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:akashjacob2005@gmail.com) 
+<p align="center">
+  <a href="https://www.linkedin.com/in/akash-jacob-148644322/"><img src="assets/link-1.svg" width="32%" alt="LinkedIn Akash Jacob"></a>
+  <a href="https://akashjacob2005-rgb.github.io/"><img src="assets/link-2.svg" width="32%" alt="Portfolio See My Portfolio"></a>
+  <a href="mailto:akashjacob2005@gmail.com"><img src="assets/link-3.svg" width="32%" alt="Email akashjacob2005@gmail.com"></a>
+</p>
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=akashjacob2005-rgb&theme=dark&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=akashjacob2005-rgb&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=akashjacob2005-rgb&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+<p align="center">
+  <img src="assets/header-work.svg" width="100%" alt="Featured work">
+</p>
 
----
-[![](https://komarev.com/ghpvc/?username=akashjacob2005-rgb&icon=0&color=0)](https://visitcount.itsvg.in)
+<p align="center">
+  <a href="https://github.com/akashjacob2005-rgb/Neuroguard"><img src="assets/project-1.svg" width="49%" alt="NeuroGuard: Screens for Cognitive Decline with six browser tests and a trained Speech Model."></a>
+  <a href="https://github.com/akashjacob2005-rgb/Legal-Lense"><img src="assets/project-2.svg" width="49%" alt="Legal Lense: Four AI Agents turn contracts into plain, risk-checked reports."></a>
+  <a href="https://github.com/akashjacob2005-rgb/DSA"><img src="assets/project-3.svg" width="49%" alt="DSA: My LeetCode solutions in C++, from regular practice."></a>
+  <a href="https://github.com/akashjacob2005-rgb/akashjacob2005-rgb.github.io"><img src="assets/project-4.svg" width="49%" alt="Portfolio: My site, with a physics ID Badge you can drag, swing and flip."></a>
+</p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: cpp, py, pytorch, sklearn, fastapi, react, js, nodejs, postgres, redis, docker, aws">
+</p>
+
+<p align="center">
+  <img src="profile/city-3d.svg" width="100%" alt="akashjacob2005-rgb's last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, stars, forks, repos, best streak and top languages. Updated daily.">
+</p>
+
+<p align="center">
+  <img src="profile/fish.svg" width="100%" alt="Fish tank: a fish swims through the empty days of akashjacob2005-rgb's contribution graph and eats the food in them, while every day with contributions stays. Updated daily.">
+</p>
+
+<p align="center"><sub>Design adapted from <a href="https://github.com/Yadavbalbir/sudoengineer-resources">github-profile-alive</a> by Yadavbalbir (CC BY-NC 4.0)</sub></p>

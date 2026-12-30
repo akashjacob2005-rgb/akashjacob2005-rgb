@@ -1,0 +1,90 @@
+{
+  "username": "akashjacob2005-rgb",
+  "name": "Akash J",
+  "accent": "#d7ff3c",
+  "roles": [
+    "AI / ML Engineer",
+    "Healthcare + Legal AI",
+    "Agentic Systems"
+  ],
+  "chips": [
+    "Open to Internships",
+    "Bengaluru, India"
+  ],
+  "headlines": [
+    "I build AI that turns messy data into something people trust.",
+    "Best Paper, SSMRV International Conference 2026.",
+    "Interned at Boston Technology Corporation: OCR on Medical Forms.",
+    "AWS Certified Cloud Practitioner."
+  ],
+  "about": [
+    "I'm a fourth-year Computer Science (Data Science) student at Dayananda Sagar Academy of Technology and Management. I like work that sits between models and the software around them: training something that's well calibrated, then shipping it behind an API that's secure, tested and containerised.",
+    "Lately that's meant Agentic LLM Workflows, and studying how they fail. I build Multi-Agent Systems where each agent has one clear job, with FastAPI on the backend, React on the frontend and Docker to ship it all. Most of my projects are in Healthcare and Legal AI, using fine-tuned Transformers and OCR Pipelines.",
+    "Outside of code, I led my department's 30-member team to multiple wins in college cultural events."
+  ],
+  "now": "Practising DSA in C++ and looking for Internships.",
+  "links": [
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "handle": "Akash Jacob",
+      "url": "https://www.linkedin.com/in/akash-jacob-148644322/"
+    },
+    {
+      "kind": "website",
+      "label": "Portfolio",
+      "handle": "See My Portfolio",
+      "url": "https://akashjacob2005-rgb.github.io/"
+    },
+    {
+      "kind": "email",
+      "label": "Email",
+      "handle": "akashjacob2005@gmail.com",
+      "url": "mailto:akashjacob2005@gmail.com"
+    }
+  ],
+  "work_subtitle": "Things I Built",
+  "projects": [
+    {
+      "repo": "NeuroGuard",
+      "description": "Screens for Cognitive Decline with six browser tests and a trained Speech Model.",
+      "language": "Python",
+      "language_color": "#3572A5",
+      "url": "https://github.com/akashjacob2005-rgb/Neuroguard"
+    },
+    {
+      "repo": "Legal Lense",
+      "description": "Four AI Agents turn contracts into plain, risk-checked reports.",
+      "language": "Python",
+      "language_color": "#3572A5",
+      "url": "https://github.com/akashjacob2005-rgb/Legal-Lense"
+    },
+    {
+      "repo": "DSA",
+      "description": "My LeetCode solutions in C++, from regular practice.",
+      "language": "C++",
+      "language_color": "#f34b7d"
+    },
+    {
+      "repo": "Portfolio",
+      "url": "https://github.com/akashjacob2005-rgb/akashjacob2005-rgb.github.io",
+      "description": "My site, with a physics ID Badge you can drag, swing and flip.",
+      "language": "HTML",
+      "language_color": "#e34c26"
+    }
+  ],
+  "tools": [
+    "cpp",
+    "py",
+    "pytorch",
+    "sklearn",
+    "fastapi",
+    "react",
+    "js",
+    "nodejs",
+    "postgres",
+    "redis",
+    "docker",
+    "aws"
+  ]
+}
